@@ -1,0 +1,101 @@
+{
+  "expo": {
+    "name": "Smart Mark",
+    "slug": "Smart-Mark",
+    "version": "1.1.3",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "smartmark",
+    "userInterfaceStyle": "automatic",
+    "jsEngine": "hermes",
+    "newArchEnabled": true,
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "smart",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+
+    "android": {
+      "package": "com.luiz_genz.SmartMark",
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "resize",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": ["NOTIFICATIONS"],
+
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            { "scheme": "whatsapp" },
+            { "scheme": "mailto" },
+            { "scheme": "tel" },
+            { "scheme": "sms" },
+            { "scheme": "https", "host": "wa.me" },
+            { "scheme": "https", "host": "api.whatsapp.com" }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+
+      "queries": [
+        { "package": "com.whatsapp" },
+        { "package": "com.google.android.gm" }
+      ]
+    },
+
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#04132B"
+    },
+
+    "assetBundlePatterns": [
+      "assets/images/*",
+      "assets/fonts/*",
+      "assets/lottie/*"
+    ],
+
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#04132B",
+          "dark": {
+            "image": "./assets/images/splash-icon.png",
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-web-browser"
+    ],
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+
+    "extra": {
+      "API_URL": "https://smartproduction.vercel.app/api",
+      "FB_API_KEY": "AIzaSyA2ZhzDmkiRbUtXSA5_0bbu3cM1w3xtA8U",
+      "FB_AUTH_DOMAIN": "smart-mark-e5c63.firebaseapp.com",
+      "FB_PROJECT_ID": "smart-mark-e5c63",
+      "FB_STORAGE_BUCKET": "smart-mark-e5c63.firebasestorage.app",
+      "FB_MESSAGING_SENDER_ID": "356380912834",
+      "FB_APP_ID": "1:356380912834:web:33e9dc33c39c848be99f5b",
+      "FB_MEASUREMENT_ID": "G-6TT860XM52",
+      "router": {},
+      "eas": {
+        "projectId": "40c5bcec-c306-4b1b-87cc-62f2f3f448fc"
+      }
+    }
+  }
+}
